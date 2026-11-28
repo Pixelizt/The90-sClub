@@ -92,6 +92,7 @@ export const footerNav = [
   { href: "/menu", label: "Menu" },
   { href: "/kerala-food", label: "Kerala Specials" },
   { href: "/#parties", label: "Parties & Events" },
+  { href: "/blog", label: "Blog" },
   { href: "/visit", label: "Contact" },
 ] as const;
 

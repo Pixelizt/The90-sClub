@@ -46,7 +46,7 @@ export function SiteHeader() {
   }, [open]);
 
   // Pages without a dark hero get the light header from the top.
-  const lightPage = pathname === "/menu";
+  const lightPage = pathname === "/menu" || pathname.startsWith("/blog/");
   const light = scrolled || open || lightPage;
 
   return (

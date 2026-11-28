@@ -19,6 +19,12 @@ export const seo = {
       "Kerala food in Electronic City: Kerala Style Chicken Biryani, Coconut Fish Curry, Naadan Chicken Curry and Prawns Ghee Roast, with Flying Fox craft beer.",
     path: "/kerala-food",
   },
+  blog: {
+    title: "Blog: Kerala Food, Craft Beer & Visits | The 90s Club",
+    description:
+      "Guides from The 90s Club, Electronic City: the Kerala kitchen, Flying Fox craft beer, team lunches and planning a visit to Millennium Plaza, Hebbagodi.",
+    path: "/blog",
+  },
   visit: {
     title: "Visit The 90s Club | Millennium Plaza, Hebbagodi, E-City",
     description:
