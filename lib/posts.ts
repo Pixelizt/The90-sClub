@@ -58,7 +58,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "**Chicken Stew** is the pairing the kitchen itself suggests. It is a mild, coconut-milk stew, and the menu says to order it with the biryani for the table."
+        "text": "**Chicken Stew** is the pairing the kitchen itself suggests. It is a mild, coconut-milk stew, and the menu suggests ordering it with the biryani."
       },
       {
         "type": "p",
@@ -157,7 +157,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "The 90s Club is a taproom as well as a kitchen. Flying Fox craft beer is on tap, along with cocktails and beer buckets for the table. The seafood and ghee roasts are the plates that sell most with a beer bucket on a Friday night, so they are a natural match if you are having a drink. The full drinks list is shared on request."
+        "text": "The 90s Club is a taproom and a kitchen. Flying Fox craft beer is on tap, along with cocktails and beer buckets for the table. The seafood and ghee roasts are the plates that sell most with a beer bucket on a Friday night, so they are a natural match if you are having a drink. The full drinks list is shared on request."
       },
       {
         "type": "p",
@@ -296,7 +296,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "The room is on the top floor of Millennium Plaza, fully enclosed and air-conditioned, with about 80 seats. That keeps lunch comfortable on a hot day and dinner relaxed on a rainy evening."
+        "text": "The room is on the top floor of Millennium Plaza, fully enclosed and air-conditioned, with about 80 seats. That keeps lunch comfortable on a hot day, and dinner relaxed on a rainy evening."
       },
       {
         "type": "h2",
@@ -354,7 +354,7 @@ export const posts: Post[] = [
     body: [
       {
         "type": "p",
-        "text": "Planning a team lunch sounds simple until you try to find a place that suits everyone. Some colleagues want a proper meal, some want a drink, and some just want somewhere comfortable to talk. A restobar in Electronic City can solve all three, and The 90s Club, on Hosur Road in Hebbagodi, lists team lunches as one of the things it does most."
+        "text": "Planning a team lunch sounds simple until you try to find a place that suits everyone. Some colleagues want a proper meal, some want a drink, and some want somewhere comfortable to talk. A restobar in Electronic City can do all three, and The 90s Club on Hosur Road in Hebbagodi lists team lunches as one of the things it does most."
       },
       {
         "type": "p",
@@ -531,11 +531,11 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "The 90s Club, also known as The 90s Club Taproom and Kitchen, opened in February 2026. It was started by two friends, Akhil Kumar and Sathish, who wanted three things in one place: the music they grew up on, the Kerala food they missed in Electronic City, and a taproom where a Thursday night can run late."
+        "text": "The 90s Club, also known as The 90s Club Taproom and Kitchen, opened in February 2026. Two friends, Akhil Kumar and Sathish, started it because they wanted three things in one place: the music they grew up on, the Kerala food they missed in Electronic City, and a taproom where a Thursday night can run late."
       },
       {
         "type": "p",
-        "text": "The result is a retro taproom with a Kerala kitchen. It is part restaurant, part bar, and fully committed to the 90s."
+        "text": "The result is a retro taproom with a Kerala kitchen. Part restaurant, part bar, and fully committed to the 90s."
       },
       {
         "type": "h2",
@@ -625,7 +625,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "A restobar in Electronic City needs a room people want to stay in, and The 90s Club leans fully into its theme. Everything in the room, from the boombox booth to the cassette-wall art, is a nod to the 90s."
+        "text": "A restobar in Electronic City needs a room people want to stay in, and The 90s Club leans fully into its theme. Everything in the room, from the boombox booth to the cassette-wall art, nods to the 90s."
       },
       {
         "type": "p",
@@ -703,7 +703,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "The 90s Club calls itself a taproom and kitchen, and that describes it well. On one side, there is a kitchen that leads with Kerala plates. On the other, a bar pours Flying Fox craft beer and mixes cocktails."
+        "text": "The 90s Club calls itself a taproom and kitchen, and that describes it well. On one side, a kitchen leads with Kerala plates. On the other, a bar pours Flying Fox craft beer and mixes cocktails."
       },
       {
         "type": "p",
@@ -740,7 +740,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "The bar pours Flying Fox craft beer on tap. There are cocktails too, and beer buckets built for a table of friends. The taproom also runs bucket offers and BOGO deals on selected drinks."
+        "text": "The bar pours Flying Fox craft beer on tap. They also have cocktails, and beer buckets built for a table of friends. The taproom also runs bucket offers and BOGO deals on selected drinks."
       },
       {
         "type": "p",
@@ -805,7 +805,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "The 90s Club is a retro taproom. The decor is a nod to the 90s, from the boombox booth to the cassette-wall art, and the music you grew up on plays all night. There is booth seating with orange tables under hanging bulbs, and high tables near the lit logo bar."
+        "text": "The 90s Club is a retro taproom. The decor is a nod to the 90s, from the boombox booth to the cassette-wall art, and the music you grew up on plays all night. There is booth seating with orange tables under hanging bulbs, plus high tables near the lit logo bar."
       },
       {
         "type": "p",
@@ -1111,7 +1111,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "If you are driving, parking is available at Millennium Plaza. For anyone planning to drink, it is worth arranging a ride home in advance. Please drink responsibly. Legal drinking age applies."
+        "text": "If you are driving, parking is available at Millennium Plaza. If you plan to drink, it is worth arranging a ride home in advance. Please drink responsibly. Legal drinking age applies."
       },
       {
         "type": "p",
@@ -1160,7 +1160,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "A late evening at a pub in Electronic City does not need much planning. At The 90s Club, the hours, the indoor seating and the kitchen are already set up for it. All you need to bring is your group."
+        "text": "A late evening at a pub in Electronic City does not need much planning. At The 90s Club, the hours, indoor seating, and kitchen are already set up for it. All you need to bring is your group."
       }
     ],
   },
@@ -1174,7 +1174,7 @@ export const posts: Post[] = [
     body: [
       {
         "type": "p",
-        "text": "If you are searching for a pub in Electronic City that takes its food as seriously as its beer, The 90s Club is worth a look. It sits on the top floor of Millennium Plaza on Hosur Road in Hebbagodi, and it brings together three things under one roof: a Kerala kitchen, Flying Fox craft beer on tap, and the music you grew up on."
+        "text": "If you are looking for a pub in Electronic City that takes its food as seriously as its beer, The 90s Club is worth a look. It sits on the top floor of Millennium Plaza on Hosur Road in Hebbagodi, bringing together three things under one roof: a Kerala kitchen, Flying Fox craft beer on tap, and the music you grew up on."
       },
       {
         "type": "p",
@@ -1190,7 +1190,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "That idea shows up everywhere in the room. From the boombox booth to the cassette-wall art, the decor is a nod to that decade. It feels like a retro pub, but the kitchen is what keeps people coming back."
+        "text": "That idea shows up everywhere in the room. From the boombox booth to the cassette-wall art, the decor nods to that decade. It feels like a retro pub, but the kitchen is what keeps people coming back."
       },
       {
         "type": "h2",
@@ -1255,7 +1255,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "The menu is led by Kerala dishes. The Kerala Style Chicken Biryani is the bestseller, made with short-grain rice and slow-cooked chicken and served with curry and flatbread. Coconut Fish Curry, Naadan Chicken Curry and Chicken Stew round out the signature plates."
+        "text": "Kerala dishes lead the menu. The Kerala Style Chicken Biryani is the bestseller, made with short-grain rice and slow-cooked chicken and served with curry and flatbread. Coconut Fish Curry, Naadan Chicken Curry and Chicken Stew round out the signature plates."
       },
       {
         "type": "p",
