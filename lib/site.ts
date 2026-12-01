@@ -113,6 +113,7 @@ export const footerNav: readonly NavLink[] = [
   { href: "/lunch-dinner", label: "Lunch & Dinner" },
   { href: "/celebrations", label: "Birthdays & Celebrations" },
   { href: "/corporate-team-dining", label: "Corporate & Team Dining" },
+  { href: "/blog", label: "Blog" },
   { href: "/visit", label: "Contact" },
 ];
 

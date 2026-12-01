@@ -19,6 +19,12 @@ export const seo = {
       "Kerala restaurant in Electronic City: chicken biryani ₹349, coconut fish curry, naadan chicken curry, prawn ghee roast and Flying Fox craft beer.",
     path: "/kerala-food",
   },
+  blog: {
+    title: "Blog: Kerala Food, Craft Beer & Visits | The 90s Club",
+    description:
+      "Guides from The 90s Club, Electronic City: the Kerala kitchen, Flying Fox craft beer, team lunches and planning a visit to Millennium Plaza, Hebbagodi.",
+    path: "/blog",
+  },
   visit: {
     title: "Pub in Hebbagodi, Hosur Road | The 90s Club, E-City",
     description:

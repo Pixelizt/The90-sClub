@@ -10,6 +10,7 @@ export function PageHero({
   title,
   lede,
   photo,
+  variant,
   breadcrumb,
   actions,
   titleClassName,
@@ -18,6 +19,7 @@ export function PageHero({
   title: string;
   lede: string;
   photo: Photo;
+  variant?: "banner";
   /** Current page name. Shows "Home › name" above the eyebrow. */
   breadcrumb?: string;
   /** Buttons under the lede. */
@@ -25,7 +27,9 @@ export function PageHero({
   titleClassName?: string;
 }) {
   return (
-    <header className="relative flex min-h-[26rem] items-end overflow-hidden bg-black text-ivory lg:min-h-[34rem]">
+    <header className={variant === "banner"
+      ? "relative flex min-h-[min(58vh,640px)] w-full items-end overflow-hidden bg-black text-ivory max-[640px]:min-h-[min(46vh,420px)]"
+      : "relative flex min-h-[26rem] items-end overflow-hidden bg-black text-ivory lg:min-h-[34rem]"}>
       <Image
         src={photo.src}
         alt={photo.alt}

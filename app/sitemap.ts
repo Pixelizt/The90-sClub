@@ -1,8 +1,9 @@
 import type { MetadataRoute } from "next";
 
+import { publishedPosts } from "@/lib/posts";
 import { getSiteUrl } from "@/lib/site-url";
 
-/** Set to the deploy date of the SEO update. No blog URLs until the blog branch is fixed (handover B5). */
+/** Set to the deploy date of the SEO update. */
 const lastModified = "2026-12-01";
 
 const pages: { path: string; changeFrequency: "weekly" | "monthly"; priority: number }[] = [
@@ -17,10 +18,23 @@ const pages: { path: string; changeFrequency: "weekly" | "monthly"; priority: nu
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = getSiteUrl();
-  return pages.map(({ path, changeFrequency, priority }) => ({
+  const staticPages: MetadataRoute.Sitemap = pages.map(({ path, changeFrequency, priority }) => ({
     url: `${base}${path}`,
     lastModified,
     changeFrequency,
     priority,
   }));
+
+  const newest = publishedPosts.reduce((latest, post) => (post.date > latest ? post.date : latest), lastModified);
+
+  return [
+    ...staticPages,
+    { url: `${base}/blog`, lastModified: newest, changeFrequency: "weekly" as const, priority: 0.6 },
+    ...publishedPosts.map((post) => ({
+      url: `${base}/blog/${post.slug}`,
+      lastModified: post.date,
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+    })),
+  ];
 }
