@@ -38,9 +38,10 @@ export const geo = {
   longitude: 77.6793577,
 } as const;
 
+/** Google Business Profile, checked 1 Dec 2026 (google.com/maps?cid=5348012813273663161). Update when it changes. */
 export const rating = {
-  value: "4.7",
-  count: 84,
+  value: "4.5",
+  count: 105,
   source: "Google",
 } as const;
 
