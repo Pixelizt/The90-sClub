@@ -9,6 +9,7 @@ const aspects = {
   square: "aspect-square",
   tall: "aspect-[4/5]",
   hero: "aspect-[3/2]",
+  cinema: "aspect-video",
 } as const;
 
 export function VenuePhoto({

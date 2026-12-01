@@ -7,7 +7,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { StickyCtas } from "@/components/sticky-ctas";
 import { siteIcons, ogImage } from "@/lib/metadata";
-import { restaurantJsonLd } from "@/lib/schema";
+import { restaurantJsonLd, websiteJsonLd } from "@/lib/schema";
 import { seo } from "@/lib/seo";
 import { getSiteUrl } from "@/lib/site-url";
 
@@ -91,6 +91,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <SiteFooter />
         <StickyCtas />
         <JsonLd data={restaurantJsonLd()} />
+        <JsonLd data={websiteJsonLd()} />
       </body>
     </html>
   );

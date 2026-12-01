@@ -38,9 +38,10 @@ export const geo = {
   longitude: 77.6793577,
 } as const;
 
+/** Google Business Profile, checked 1 Dec 2026 (google.com/maps?cid=5348012813273663161). Update when it changes. */
 export const rating = {
-  value: "4.7",
-  count: 84,
+  value: "4.5",
+  count: 105,
   source: "Google",
 } as const;
 
@@ -76,25 +77,45 @@ export function whatsappHref(message: string) {
   return `https://wa.me/${phone.whatsapp}?text=${encodeURIComponent(message)}`;
 }
 
-/** Header nav, per the wireframe. */
-export const primaryNav = [
+export type NavLink = { href: string; label: string };
+export type NavItem = NavLink & { children?: readonly NavLink[] };
+
+/** Header nav (SEO handover B1). Parents stay links; children open in a small dropdown. */
+export const primaryNav: readonly NavItem[] = [
   { href: "/", label: "Home" },
-  { href: "/menu", label: "Menu" },
-  { href: "/kerala-food", label: "Kerala Specials" },
-  { href: "/#parties", label: "Parties & Events" },
+  {
+    href: "/menu",
+    label: "Menu",
+    children: [
+      { href: "/menu", label: "Full Menu" },
+      { href: "/kerala-food", label: "Kerala Specials" },
+      { href: "/lunch-dinner", label: "Lunch & Dinner" },
+    ],
+  },
+  {
+    href: "/celebrations",
+    label: "Parties & Events",
+    children: [
+      { href: "/celebrations", label: "Birthdays & Celebrations" },
+      { href: "/corporate-team-dining", label: "Corporate & Team Dining" },
+      { href: "/#parties", label: "Group booking form" },
+    ],
+  },
   { href: "/#gallery", label: "Gallery" },
   { href: "/visit", label: "Contact" },
-] as const;
+];
 
-/** Footer quick links: the wireframe list plus the inner pages. */
-export const footerNav = [
+/** Footer quick links (SEO handover B2): all seven pages. */
+export const footerNav: readonly NavLink[] = [
   { href: "/", label: "Home" },
   { href: "/menu", label: "Menu" },
   { href: "/kerala-food", label: "Kerala Specials" },
-  { href: "/#parties", label: "Parties & Events" },
+  { href: "/lunch-dinner", label: "Lunch & Dinner" },
+  { href: "/celebrations", label: "Birthdays & Celebrations" },
+  { href: "/corporate-team-dining", label: "Corporate & Team Dining" },
   { href: "/blog", label: "Blog" },
   { href: "/visit", label: "Contact" },
-] as const;
+];
 
 export const allNav = footerNav;
 

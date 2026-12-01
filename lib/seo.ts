@@ -1,22 +1,22 @@
-/** Per-route titles and descriptions. Home and visit titles stay at or under 60 characters. */
+/** Per-route titles and descriptions. Titles stay at or under 60 characters, descriptions at or under 155. */
 
 export const seo = {
   home: {
-    title: "Retro Pub & Kerala Kitchen in Electronic City | 90s Club",
+    title: "Pub & Restaurant in Electronic City | The 90s Club",
     description:
-      "Retro taproom and Kerala kitchen at Millennium Plaza, Hebbagodi, Hosur Road. Biryani, seafood, craft beer, ₹999 beer bucket combo, BOGO drinks. 4.7 on Google. Open daily 12 PM – 12 AM.",
+      "Retro pub and restobar in Electronic City, Hebbagodi. Kerala biryani, seafood, Flying Fox craft beer, indoor AC rooftop. Open daily 12 PM to 12 AM.",
     path: "/",
   },
   menu: {
-    title: "Menu: Kerala Biryani, Seafood & Starters | The 90s Club",
+    title: "Non Veg Restaurant Menu in Electronic City | The 90s Club",
     description:
-      "The 90s Club menu, Electronic City: Kerala Style Chicken Biryani ₹349, Coconut Fish Curry ₹389, prawn starters, Chinese special. Drinks list on request.",
+      "Non-veg menu at The 90s Club, Electronic City: Chicken 65 ₹309, Prawns Ghee Roast ₹359, Kerala Chicken Biryani ₹349, Coconut Fish Curry ₹389. Veg too.",
     path: "/menu",
   },
   kerala: {
     title: "Kerala Restaurant in Electronic City | The 90s Club Kitchen",
     description:
-      "Kerala food in Electronic City: Kerala Style Chicken Biryani, Coconut Fish Curry, Naadan Chicken Curry and Prawns Ghee Roast, with Flying Fox craft beer.",
+      "Kerala restaurant in Electronic City: chicken biryani ₹349, coconut fish curry, naadan chicken curry, prawn ghee roast and Flying Fox craft beer.",
     path: "/kerala-food",
   },
   blog: {
@@ -26,9 +26,27 @@ export const seo = {
     path: "/blog",
   },
   visit: {
-    title: "Visit The 90s Club | Millennium Plaza, Hebbagodi, E-City",
+    title: "Pub in Hebbagodi, Hosur Road | The 90s Club, E-City",
     description:
-      "Millennium Plaza, 396/48 Hosur Rd, Hebbagodi, Electronic City 560100. Call +91 96321 41188. Parking at the plaza. Open daily from 12 pm.",
+      "Pub in Hebbagodi on Hosur Road, near E-City Phase 1, Huskur Gate and Biocon Hebbagodi metro. Millennium Plaza, 560100. Call +91 96321 41188.",
     path: "/visit",
+  },
+  celebrations: {
+    title: "Birthday Celebration Places in Electronic City | 90s Club",
+    description:
+      "Celebrate birthdays, anniversaries and farewells at The 90s Club, a retro pub in Electronic City. Indoor AC rooftop, Kerala food, craft beer.",
+    path: "/celebrations",
+  },
+  corporate: {
+    title: "Corporate Party Venues in Electronic City | The 90s Club",
+    description:
+      "Team lunches, office parties and corporate dinners at The 90s Club, Hebbagodi. Set menus, about 80 seats, indoor AC room, parking. Open 12 PM.",
+    path: "/corporate-team-dining",
+  },
+  lunchDinner: {
+    title: "Lunch Restaurants in Electronic City | The 90s Club",
+    description:
+      "Lunch from 12 PM and dinner till 12 AM at The 90s Club, Hebbagodi. Kerala biryani, seafood, curries and Chinese. Indoor AC room, parking on site.",
+    path: "/lunch-dinner",
   },
 } as const;

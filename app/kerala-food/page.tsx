@@ -9,7 +9,7 @@ import { dishHref, findDish, formatPrice } from "@/lib/menu";
 import { pageMetadata } from "@/lib/metadata";
 import { photos, stockDishes } from "@/lib/photos";
 import { reviews } from "@/lib/reviews";
-import { faqPageJsonLd } from "@/lib/schema";
+import { breadcrumbJsonLd, faqPageJsonLd, webPageJsonLd } from "@/lib/schema";
 import { seo } from "@/lib/seo";
 import { hours } from "@/lib/site";
 
@@ -30,11 +30,13 @@ export default function KeralaFoodPage() {
 
   return (
     <>
+      <JsonLd data={webPageJsonLd("Kerala restaurant in Electronic City", seo.kerala.path, seo.kerala.description)} />
+      <JsonLd data={breadcrumbJsonLd([{ name: "Kerala Specials", path: seo.kerala.path }])} />
       <JsonLd data={faqPageJsonLd(keralaFaqs)} />
       <PageHero
         eyebrow="Kerala specials"
-        title="Kerala food in Electronic City"
-        lede="Biryani, coconut fish curry, naadan chicken and prawn ghee roast from the kitchen at The 90s Club, Millennium Plaza, Hebbagodi."
+        title="Kerala restaurant in Electronic City"
+        lede="Kerala biryani, fish curry, naadan chicken and prawn ghee roast from the kitchen at The 90s Club, Millennium Plaza, Hebbagodi."
         photo={photos.foodSpread}
       />
 
@@ -62,7 +64,7 @@ export default function KeralaFoodPage() {
         <div className="lux-container">
           <p className="eyebrow text-gold-ink">02 — Signature Plates</p>
           <h2 className="lux-h2 mt-4 text-ink">
-            The <em>signature</em> plates
+            Biryani and <em>signature</em> plates
           </h2>
           <ul className="mt-12 grid gap-x-7 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
             {plates.map((plate) => {
