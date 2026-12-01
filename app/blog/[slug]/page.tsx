@@ -54,27 +54,28 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       />
 
       <article className="bg-ivory">
-        <header className="lux-container pt-32 lg:pt-40">
-          <p className="eyebrow text-gold-ink">
-            <TextLink href="/blog">Blog</TextLink> · <time dateTime={post.date}>{formatPostDate(post.date)}</time>
-          </p>
-          <h1 className="lux-h2 mt-5 max-w-[30ch] text-ink">{post.title}</h1>
-          <p className="prose-body mt-5 text-ink-soft">{post.description}</p>
-          <div className="lux-photo relative mt-10 aspect-[16/9]">
-            <Image
-              src={post.cover.src}
-              alt={post.cover.alt}
-              fill
-              priority
-              sizes="(min-width: 1280px) 1200px, 100vw"
-              className="object-cover"
-              style={post.cover.position ? { objectPosition: post.cover.position } : undefined}
-            />
+        <header className="relative flex min-h-[min(58vh,640px)] w-full items-end overflow-hidden bg-black text-ivory max-[640px]:min-h-[min(46vh,420px)]">
+          <Image
+            src={post.cover.src}
+            alt={post.cover.alt}
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover"
+            style={post.cover.position ? { objectPosition: post.cover.position } : undefined}
+          />
+          <div className="lux-scrim-banner absolute inset-0" />
+          <div className="lux-container lux-on-photo relative z-10 pt-32 pb-10 lg:pb-14">
+            <p className="eyebrow text-gold-highlight">
+              <TextLink href="/blog" tone="onDark">Blog</TextLink> · <time dateTime={post.date}>{formatPostDate(post.date)}</time>
+            </p>
+            <h1 className="lux-h2 mt-5 max-w-[30ch] text-ivory">{post.title}</h1>
           </div>
         </header>
 
         <div className="lux-container lux-section">
           <div className="mx-auto max-w-[68ch]">
+            <p className="prose-body mb-10 text-ink-soft">{post.description}</p>
             <PostBody blocks={post.body} />
           </div>
         </div>

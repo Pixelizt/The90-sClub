@@ -17,7 +17,7 @@ export function PageHero({
 }) {
   return (
     <header className={variant === "banner"
-      ? "relative flex aspect-[16/9] max-h-[70vh] items-end overflow-hidden bg-black text-ivory"
+      ? "relative flex min-h-[min(58vh,640px)] w-full items-end overflow-hidden bg-black text-ivory max-[640px]:min-h-[min(46vh,420px)]"
       : "relative flex min-h-[26rem] items-end overflow-hidden bg-black text-ivory lg:min-h-[34rem]"}>
       <Image
         src={photo.src}
