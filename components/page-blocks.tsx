@@ -92,7 +92,7 @@ export function Split({
         photo={photo}
         aspect={aspect}
         sizes="(min-width: 1024px) 600px, 100vw"
-        className={cn(photoSide === "left" && "lg:order-1", tone === "dark" && "lg:max-w-[34rem] lg:justify-self-end")}
+        className={cn("w-full", photoSide === "left" && "lg:order-1", tone === "dark" && "lg:max-w-[34rem] lg:justify-self-end")}
       />
     </div>
   );

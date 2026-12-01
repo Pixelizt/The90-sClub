@@ -80,7 +80,7 @@ export default function LunchDinnerPage() {
       <Block>
         <div className="grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-20">
           <BlockHeading eyebrow="01 — Why Eat Here">
-            Why come to The 90s Club <em>for a meal</em>
+            Why come to <span className="whitespace-nowrap">The 90s Club</span> <em>for a meal</em>
           </BlockHeading>
           <div>
             <IconRows
