@@ -22,7 +22,16 @@ const banned = [
   ["fourth floor", /fourth floor/],
   ["terrace", /\bterrace\b/],
   ["open-air claim", /open-air|open air|rooftop tables|under the sky/],
+  ["outdoor claim", /\boutdoor|alfresco|under the stars|skyline|sky bar/],
+  ["hold keyword: karaoke", /karaoke/],
+  ["hold keyword: live music", /live music/],
+  ["hold keyword: dj night", /dj night/],
+  ["hold keyword: bachelor", /bachelor/],
 ];
+
+/** The final copy says "not open-air" on purpose. Only the negated form is allowed. */
+const allowed = [/not (an )?open-air/g];
+const clean = (text) => allowed.reduce((t, pattern) => t.replace(pattern, ""), text);
 
 function files(dir) {
   const out = [];
@@ -38,7 +47,7 @@ function files(dir) {
 const hits = [];
 for (const root of roots) {
   for (const path of files(root)) {
-    const text = readFileSync(path, "utf8").toLowerCase();
+    const text = clean(readFileSync(path, "utf8").toLowerCase());
     for (const [label, pattern] of banned) {
       if (pattern.test(text)) hits.push(`${path}: ${label}`);
     }
@@ -46,19 +55,26 @@ for (const root of roots) {
 }
 
 for (const path of extraFiles) {
-  const text = readFileSync(path, "utf8").toLowerCase();
+  const text = clean(readFileSync(path, "utf8").toLowerCase());
   for (const [label, pattern] of banned) {
     if (pattern.test(text)) hits.push(`${path}: ${label}`);
   }
 }
 
 const seoSource = readFileSync("lib/seo.ts", "utf8");
-const homeTitle = seoSource.match(/home:\s*\{[^}]*title:\s*"([^"]+)"/s)?.[1] ?? "";
-const visitTitle = seoSource.match(/visit:\s*\{[^}]*title:\s*"([^"]+)"/s)?.[1] ?? "";
-if (homeTitle.length > 60) hits.push(`lib/seo.ts: home title is ${homeTitle.length} characters (max 60)`);
-if (visitTitle.length > 60) hits.push(`lib/seo.ts: visit title is ${visitTitle.length} characters (max 60)`);
-if (!/retro pub/.test(homeTitle.toLowerCase())) {
-  hits.push("lib/seo.ts: home title must include retro pub");
+const entries = [...seoSource.matchAll(/(\w+):\s*\{\s*title:\s*"([^"]+)",\s*description:\s*"([^"]+)"/g)].map((m) => ({
+  key: m[1],
+  title: m[2],
+  description: m[3],
+}));
+for (const { key, title, description } of entries) {
+  if ([...title].length > 60) hits.push(`lib/seo.ts: ${key} title is ${[...title].length} characters (max 60)`);
+  if ([...description].length > 155) hits.push(`lib/seo.ts: ${key} description is ${[...description].length} characters (max 155)`);
+}
+const homeTitle = entries.find((e) => e.key === "home")?.title ?? "";
+const visitTitle = entries.find((e) => e.key === "visit")?.title ?? "";
+if (!/\bpub\b/.test(homeTitle.toLowerCase()) || !/electronic city/.test(homeTitle.toLowerCase())) {
+  hits.push("lib/seo.ts: home title must include pub and Electronic City");
 }
 
 if (hits.length) {

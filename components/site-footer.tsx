@@ -22,7 +22,7 @@ export function SiteFooter() {
             A retro 90s taproom with a Kerala kitchen at Millennium Plaza, Hebbagodi. Craft beer, seafood, biryani and
             the music you grew up on.
           </p>
-          <h3 className="mt-8 font-heading text-2xl leading-none font-medium">Hours</h3>
+          <h2 className="mt-8 font-heading text-2xl leading-none font-medium">Hours</h2>
           <p className="mt-4 text-[0.95rem] leading-7 text-ivory/85">
             Mon – Sun ( {hours.short} )
             <br />

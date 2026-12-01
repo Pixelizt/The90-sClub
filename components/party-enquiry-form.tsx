@@ -6,13 +6,15 @@ import { phone, whatsappHref } from "@/lib/site";
 
 const occasions = ["Birthday", "Team lunch", "Date night", "Student hangout", "Other"] as const;
 
+export type Occasion = (typeof occasions)[number];
+
 /** Composes a WhatsApp message to the venue. No server, no stored data. */
-export function PartyEnquiryForm() {
+export function PartyEnquiryForm({ defaultOccasion = "Birthday" }: { defaultOccasion?: Occasion } = {}) {
   const [name, setName] = useState("");
   const [contact, setContact] = useState("");
   const [date, setDate] = useState("");
   const [guests, setGuests] = useState("");
-  const [occasion, setOccasion] = useState<(typeof occasions)[number]>("Birthday");
+  const [occasion, setOccasion] = useState<Occasion>(defaultOccasion);
 
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -53,7 +55,7 @@ export function PartyEnquiryForm() {
         </label>
         <label className="sm:col-span-2">
           <span className={label}>Occasion</span>
-          <select className="lux-input mt-2" name="occasion" value={occasion} onChange={(e) => setOccasion(e.target.value as (typeof occasions)[number])}>
+          <select className="lux-input mt-2" name="occasion" value={occasion} onChange={(e) => setOccasion(e.target.value as Occasion)}>
             {occasions.map((item) => (
               <option key={item} value={item}>
                 {item}
