@@ -645,7 +645,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "On event nights, the music runs till 1 AM. The 90s Club announces its event nights, live music and karaoke on Instagram at @the90sclubretropub, along with new plates from the kitchen. Following the page is the easiest way to know what is coming up."
+        "text": "On event nights, the music runs till 1 AM. The 90s Club announces its event nights and new plates from the kitchen on Instagram at @the90sclubretropub. Following the page is the easiest way to know what is coming up."
       },
       {
         "type": "h2",
@@ -1067,7 +1067,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Event nights are when the music runs till 1 AM. The 90s Club shares its event nights, live music, karaoke and new plates from the kitchen on Instagram at @the90sclubretropub. If you want to time your visit around one, that page is the place to check before you head out."
+        "text": "Event nights are when the music runs till 1 AM. The 90s Club shares its event nights and new plates from the kitchen on Instagram at @the90sclubretropub. If you want to time your visit around one, that page is the place to check before you head out."
       },
       {
         "type": "p",
@@ -1283,7 +1283,7 @@ export const posts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Event nights, live music and karaoke are announced on Instagram at @the90sclubretropub, so follow the page if you want to plan around them."
+        "text": "Event nights are announced on Instagram at @the90sclubretropub, so follow the page if you want to plan around them."
       },
       {
         "type": "h2",
