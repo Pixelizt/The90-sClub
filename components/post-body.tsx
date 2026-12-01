@@ -67,21 +67,21 @@ export function PostBody({ blocks }: { blocks: readonly PostBlock[] }) {
           case "table":
             return (
               <div key={index} className="overflow-x-auto">
-                <table className="w-full min-w-[32rem] border-collapse text-left text-[0.95rem]">
+                <table className="w-full min-w-[32rem] border-collapse text-start text-[0.95rem]">
                   <thead>
-                    <tr className="border-b border-gold/60">
+                    <tr className="bg-gold text-ink">
                       {block.head.map((cell) => (
-                        <th key={cell} scope="col" className="py-3 pr-4 font-heading text-[1.15rem] font-medium text-ink">
+                        <th key={cell} scope="col" className="border border-gold-shadow px-3.5 py-3 font-heading text-[1.15rem] font-semibold">
                           {cell}
                         </th>
                       ))}
                     </tr>
                   </thead>
                   <tbody>
-                    {block.rows.map((row) => (
-                      <tr key={row.join("|")} className="border-b border-line align-top">
+                    {block.rows.map((row, rowIndex) => (
+                      <tr key={row.join("|")} className={`align-top ${rowIndex % 2 === 1 ? "bg-ivory" : "bg-transparent"}`}>
                         {row.map((cell, cellIndex) => (
-                          <td key={cellIndex} className="py-3 pr-4 leading-6 text-ink-soft">
+                          <td key={cellIndex} className="border border-gold/40 px-3.5 py-3 leading-6 text-ink-soft">
                             {inline(cell)}
                           </td>
                         ))}
