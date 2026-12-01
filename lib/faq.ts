@@ -83,3 +83,112 @@ export const visitFaqs: FaqItem[] = [
     answer: `${phone.display} for calls and WhatsApp, any time the taproom is open.`,
   },
 ];
+
+/**
+ * /celebrations FAQ (SEO handover CE-11). Hidden until the client answers:
+ * - Q7 "Can we bring our own cake?"
+ */
+export const celebrationFaqs: FaqItem[] = [
+  {
+    question: "Can I book a birthday party at The 90s Club?",
+    answer: `Yes. Send your date, headcount and time through the enquiry form or WhatsApp ${phone.display}, and the team confirms on WhatsApp.`,
+  },
+  {
+    question: "How many people can you host?",
+    answer: "About 80 seats in one room. The kitchen can feed a table of twenty without fuss.",
+  },
+  {
+    question: "Is the venue indoors?",
+    answer:
+      "Yes. The 90s Club is on the top floor of Millennium Plaza, in a fully enclosed, air-conditioned room. It is not an open-air rooftop.",
+  },
+  {
+    question: "How late can the party go?",
+    answer: "We're open till 12 AM daily, and till 1 AM on event nights such as birthdays and special celebrations.",
+  },
+  {
+    // Q3 fallback text. If the client confirms fixed packages, update this answer.
+    question: "Do you have birthday packages?",
+    answer: "We put together a group menu for your headcount and budget. Message us on WhatsApp to get one.",
+  },
+  {
+    question: "Is there parking?",
+    answer: "Yes. Parking is available on site at Millennium Plaza.",
+  },
+  {
+    question: "Do you have vegetarian food for the party?",
+    answer:
+      "Yes. We serve veg starters like Dragon Paneer, Crispy Corn and Gobi Manchurian, plus Paneer Butter Masala, Dal Tadka and veg fried rice.",
+  },
+  {
+    question: "Where is The 90s Club?",
+    answer:
+      "On the top floor of Millennium Plaza, 396/48 Hosur Road, Veerasandra, Hebbagodi, Electronic City, Bengaluru 560100. Biocon Hebbagodi metro is nearby.",
+  },
+];
+
+/**
+ * /corporate-team-dining FAQ (SEO handover CO-11). Hidden until the client answers:
+ * - Q6 "Do you give a GST invoice?"
+ */
+export const corporateFaqs: FaqItem[] = [
+  {
+    question: "Can The 90s Club host a corporate party?",
+    answer:
+      "Yes. We host team lunches, office parties and team dinners for groups up to about 80 in one indoor, air-conditioned room.",
+  },
+  {
+    question: "Do you have set menus for office teams?",
+    answer: `Yes. Send your headcount and budget per head on WhatsApp ${phone.display}, and we'll share a set menu.`,
+  },
+  {
+    question: "What time can we come for a team lunch?",
+    answer: "From 12 PM, every day of the week.",
+  },
+  {
+    question: "Is the venue indoors?",
+    answer:
+      "Yes. It's a fully enclosed, air-conditioned room on the top floor of Millennium Plaza. It is not an open-air rooftop.",
+  },
+  {
+    question: "Is there parking for a team?",
+    answer: "Yes. Parking is available on site at Millennium Plaza.",
+  },
+  {
+    question: "How far is it from the Electronic City tech parks?",
+    answer:
+      "We're on Hosur Road in Hebbagodi, a short drive from Electronic City Phase 1 and Phase 2, with Biocon Hebbagodi metro nearby.",
+  },
+];
+
+/**
+ * /lunch-dinner FAQ (SEO handover LD-10). Hidden until the client answers:
+ * - Q5 "Are children welcome?"
+ */
+export const lunchDinnerFaqs: FaqItem[] = [
+  {
+    question: "What time does The 90s Club open for lunch?",
+    answer: "12 PM, every day of the week.",
+  },
+  {
+    question: "How late is dinner served?",
+    answer: "Until 12 AM every day, and till 1 AM on event nights.",
+  },
+  {
+    question: "How much does lunch or dinner cost?",
+    answer: "About ₹400 to ₹1,000 for two, depending on what you order.",
+  },
+  {
+    question: "Do you serve vegetarian food?",
+    answer:
+      "Yes. Veg starters like Dragon Paneer and Crispy Corn, and mains like Paneer Butter Masala, Kadai Paneer and Dal Tadka.",
+  },
+  {
+    question: "Do I need to book a table?",
+    answer: `Not for most lunches. For dinner from Thursday to Saturday, and for groups, book on WhatsApp ${phone.display}.`,
+  },
+  {
+    question: "Is the restaurant indoors?",
+    answer: "Yes. It's a fully enclosed, air-conditioned room on the top floor of Millennium Plaza.",
+  },
+];

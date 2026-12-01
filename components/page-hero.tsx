@@ -1,17 +1,28 @@
 import Image from "next/image";
+import Link from "next/link";
+import type { ReactNode } from "react";
 
 import type { Photo } from "@/lib/photos";
+import { cn } from "@/lib/utils";
 
 export function PageHero({
   eyebrow,
   title,
   lede,
   photo,
+  breadcrumb,
+  actions,
+  titleClassName,
 }: {
   eyebrow: string;
   title: string;
   lede: string;
   photo: Photo;
+  /** Current page name. Shows "Home › name" above the eyebrow. */
+  breadcrumb?: string;
+  /** Buttons under the lede. */
+  actions?: ReactNode;
+  titleClassName?: string;
 }) {
   return (
     <header className="relative flex min-h-[26rem] items-end overflow-hidden bg-black text-ivory lg:min-h-[34rem]">
@@ -26,9 +37,25 @@ export function PageHero({
       />
       <div className="lux-scrim-left absolute inset-0" />
       <div className="lux-container lux-on-photo relative z-10 pt-32 pb-14 lg:pt-40 lg:pb-20">
+        {breadcrumb ? (
+          <nav aria-label="Breadcrumb" className="mb-4">
+            <ol className="flex flex-wrap items-center gap-x-2 text-[0.7rem] tracking-[0.18em] text-ivory/75 uppercase">
+              <li>
+                <Link href="/" className="underline-offset-4 hover:text-gold-highlight hover:underline">
+                  Home
+                </Link>
+              </li>
+              <li aria-hidden="true">›</li>
+              <li aria-current="page" className="text-ivory/90">
+                {breadcrumb}
+              </li>
+            </ol>
+          </nav>
+        ) : null}
         <p className="eyebrow text-gold-highlight">{eyebrow}</p>
-        <h1 className="lux-h1 mt-5 max-w-[16ch] text-ivory">{title}</h1>
+        <h1 className={cn("lux-h1 mt-5 max-w-[16ch] text-ivory", titleClassName)}>{title}</h1>
         <p className="prose-body mt-5 max-w-[56ch] text-ivory/90">{lede}</p>
+        {actions ? <div className="mt-8 flex flex-wrap items-center gap-3">{actions}</div> : null}
       </div>
     </header>
   );

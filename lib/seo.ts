@@ -25,4 +25,22 @@ export const seo = {
       "Pub in Hebbagodi on Hosur Road, near E-City Phase 1, Huskur Gate and Biocon Hebbagodi metro. Millennium Plaza, 560100. Call +91 96321 41188.",
     path: "/visit",
   },
+  celebrations: {
+    title: "Birthday Celebration Places in Electronic City | 90s Club",
+    description:
+      "Celebrate birthdays, anniversaries and farewells at The 90s Club, a retro pub in Electronic City. Indoor AC rooftop, Kerala food, craft beer.",
+    path: "/celebrations",
+  },
+  corporate: {
+    title: "Corporate Party Venues in Electronic City | The 90s Club",
+    description:
+      "Team lunches, office parties and corporate dinners at The 90s Club, Hebbagodi. Set menus, about 80 seats, indoor AC room, parking. Open 12 PM.",
+    path: "/corporate-team-dining",
+  },
+  lunchDinner: {
+    title: "Lunch Restaurants in Electronic City | The 90s Club",
+    description:
+      "Lunch from 12 PM and dinner till 12 AM at The 90s Club, Hebbagodi. Kerala biryani, seafood, curries and Chinese. Indoor AC room, parking on site.",
+    path: "/lunch-dinner",
+  },
 } as const;
