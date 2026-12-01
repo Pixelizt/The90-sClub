@@ -26,11 +26,13 @@ import { VenuePhoto } from "@/components/venue-photo";
 import { corporateFaqs } from "@/lib/faq";
 import { pageMetadata } from "@/lib/metadata";
 import { photos } from "@/lib/photos";
-import { faqPageJsonLd } from "@/lib/schema";
+import { breadcrumbJsonLd, faqPageJsonLd, webPageJsonLd } from "@/lib/schema";
 import { seo } from "@/lib/seo";
 import { links, whatsappHref, whatsappMessages } from "@/lib/site";
 
 export const metadata = pageMetadata(seo.corporate);
+
+const title = "Corporate Party Venue in Electronic City for Teams";
 
 const groupWhatsApp = whatsappHref(whatsappMessages.group);
 
@@ -44,13 +46,15 @@ const groupWhatsApp = whatsappHref(whatsappMessages.group);
 export default function CorporateTeamDiningPage() {
   return (
     <>
+      <JsonLd data={webPageJsonLd(title, seo.corporate.path, seo.corporate.description)} />
+      <JsonLd data={breadcrumbJsonLd([{ name: "Corporate & Team Dining", path: seo.corporate.path }])} />
       <JsonLd data={faqPageJsonLd(corporateFaqs)} />
 
       {/* CO-01 Hero */}
       <PageHero
         breadcrumb="Corporate & Team Dining"
         eyebrow="Team lunches · Office parties · Team dinners"
-        title="Corporate Party Venue in Electronic City for Teams"
+        title={title}
         titleClassName="max-w-[20ch]"
         lede="The 90s Club is a retro pub and Kerala kitchen on Hosur Road, on the top floor of Millennium Plaza in Hebbagodi. We host team lunches from 12 PM, office parties in the evening and team dinners for groups of up to 80, in one fully AC indoor room with parking on site."
         photo={photos.interiorNeon}

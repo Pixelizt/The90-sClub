@@ -13,11 +13,13 @@ import { lunchDinnerFaqs } from "@/lib/faq";
 import { dishHref, findDish, formatPrice } from "@/lib/menu";
 import { pageMetadata } from "@/lib/metadata";
 import { photos, stockDishes } from "@/lib/photos";
-import { faqPageJsonLd } from "@/lib/schema";
+import { breadcrumbJsonLd, faqPageJsonLd, webPageJsonLd } from "@/lib/schema";
 import { seo } from "@/lib/seo";
 import { links, phone, rating, whatsappHref, whatsappMessages } from "@/lib/site";
 
 export const metadata = pageMetadata(seo.lunchDinner);
+
+const title = "Lunch and Dinner in Electronic City";
 
 const bookWhatsApp = whatsappHref(whatsappMessages.book);
 
@@ -40,13 +42,15 @@ const firstVisit = [
 export default function LunchDinnerPage() {
   return (
     <>
+      <JsonLd data={webPageJsonLd(title, seo.lunchDinner.path, seo.lunchDinner.description)} />
+      <JsonLd data={breadcrumbJsonLd([{ name: "Lunch & Dinner", path: seo.lunchDinner.path }])} />
       <JsonLd data={faqPageJsonLd(lunchDinnerFaqs)} />
 
       {/* LD-01 Hero */}
       <PageHero
         breadcrumb="Lunch & Dinner"
         eyebrow="Open daily · 12 PM to 12 AM"
-        title="Lunch and Dinner in Electronic City"
+        title={title}
         lede="Looking for lunch restaurants in Electronic City that also work for dinner? The 90s Club is a retro taproom and Kerala kitchen on the top floor of Millennium Plaza, Hosur Road, Hebbagodi. Come for a biryani lunch at noon or a long dinner with friends, in a fully AC indoor room with parking on site."
         photo={photos.foodSpread}
         actions={

@@ -25,11 +25,13 @@ import { VenuePhoto } from "@/components/venue-photo";
 import { celebrationFaqs } from "@/lib/faq";
 import { pageMetadata } from "@/lib/metadata";
 import { photos } from "@/lib/photos";
-import { faqPageJsonLd } from "@/lib/schema";
+import { breadcrumbJsonLd, faqPageJsonLd, webPageJsonLd } from "@/lib/schema";
 import { seo } from "@/lib/seo";
 import { links, whatsappHref, whatsappMessages } from "@/lib/site";
 
 export const metadata = pageMetadata(seo.celebrations);
+
+const title = "Birthday Celebrations in Electronic City at a Retro Pub";
 
 const groupWhatsApp = whatsappHref(whatsappMessages.group);
 
@@ -42,13 +44,15 @@ const groupWhatsApp = whatsappHref(whatsappMessages.group);
 export default function CelebrationsPage() {
   return (
     <>
+      <JsonLd data={webPageJsonLd(title, seo.celebrations.path, seo.celebrations.description)} />
+      <JsonLd data={breadcrumbJsonLd([{ name: "Celebrations", path: seo.celebrations.path }])} />
       <JsonLd data={faqPageJsonLd(celebrationFaqs)} />
 
       {/* CE-01 Hero */}
       <PageHero
         breadcrumb="Celebrations"
         eyebrow="Birthdays · Anniversaries · Farewells"
-        title="Birthday Celebrations in Electronic City at a Retro Pub"
+        title={title}
         titleClassName="max-w-[20ch]"
         lede="Looking for birthday celebration places in Electronic City? The 90s Club is a retro pub and Kerala kitchen on the top floor of Millennium Plaza, Hebbagodi. Book reserved tables, order group menus for the table, and celebrate to the music you grew up on in a fully AC indoor room."
         photo={photos.foodSpread}

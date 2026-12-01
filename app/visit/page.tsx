@@ -11,7 +11,7 @@ import { TextLink } from "@/components/text-link";
 import { visitFaqs } from "@/lib/faq";
 import { pageMetadata } from "@/lib/metadata";
 import { photos } from "@/lib/photos";
-import { faqPageJsonLd } from "@/lib/schema";
+import { breadcrumbJsonLd, faqPageJsonLd, webPageJsonLd } from "@/lib/schema";
 import { seo } from "@/lib/seo";
 import { address, areas, hours, links, metro, phone, whatsappHref, whatsappMessages } from "@/lib/site";
 
@@ -20,6 +20,8 @@ export const metadata = pageMetadata(seo.visit);
 export default function VisitPage() {
   return (
     <>
+      <JsonLd data={webPageJsonLd("Find The 90s Club", seo.visit.path, seo.visit.description)} />
+      <JsonLd data={breadcrumbJsonLd([{ name: "Contact", path: seo.visit.path }])} />
       <JsonLd data={faqPageJsonLd(visitFaqs)} />
       <PageHero
         eyebrow="Electronic City · Hebbagodi"

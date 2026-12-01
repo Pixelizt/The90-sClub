@@ -9,7 +9,7 @@ import { dishHref, findDish, formatPrice } from "@/lib/menu";
 import { pageMetadata } from "@/lib/metadata";
 import { photos, stockDishes } from "@/lib/photos";
 import { reviews } from "@/lib/reviews";
-import { faqPageJsonLd } from "@/lib/schema";
+import { breadcrumbJsonLd, faqPageJsonLd, webPageJsonLd } from "@/lib/schema";
 import { seo } from "@/lib/seo";
 import { hours } from "@/lib/site";
 
@@ -30,6 +30,8 @@ export default function KeralaFoodPage() {
 
   return (
     <>
+      <JsonLd data={webPageJsonLd("Kerala restaurant in Electronic City", seo.kerala.path, seo.kerala.description)} />
+      <JsonLd data={breadcrumbJsonLd([{ name: "Kerala Specials", path: seo.kerala.path }])} />
       <JsonLd data={faqPageJsonLd(keralaFaqs)} />
       <PageHero
         eyebrow="Kerala specials"
