@@ -4,7 +4,7 @@ import Link from "next/link";
 import { PageHero } from "@/components/page-hero";
 import { pageMetadata } from "@/lib/metadata";
 import { photos } from "@/lib/photos";
-import { formatPostDate, posts } from "@/lib/posts";
+import { formatPostDate, minutesToRead, posts } from "@/lib/posts";
 import { seo } from "@/lib/seo";
 
 export const metadata = pageMetadata(seo.blog);
@@ -42,11 +42,14 @@ export default function BlogIndexPage() {
                   </div>
                   <p className="mt-5 text-[0.7rem] tracking-[0.18em] text-gold-ink uppercase">
                     <time dateTime={post.date}>{formatPostDate(post.date)}</time>
+                    {" · "}
+                    {minutesToRead(post)} min read
                   </p>
                   <h3 className="mt-2 font-heading text-[1.45rem] leading-tight text-ink group-hover:text-gold-ink">
                     {post.title}
                   </h3>
                   <p className="mt-3 text-sm leading-6 text-ink-soft">{post.description}</p>
+                  <span className="pill-sm pill-gold mt-5 inline-flex">Read more</span>
                 </Link>
               </li>
             ))}

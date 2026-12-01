@@ -1333,3 +1333,21 @@ export function formatPostDate(date: string) {
     timeZone: "Asia/Kolkata",
   });
 }
+
+function wordsIn(text: string) {
+  return text.split(/\s+/).filter(Boolean).length;
+}
+
+/** Word count from the post body, used for the card reading time. */
+export function postWordCount(post: Post) {
+  return post.body.reduce((total, block) => {
+    if (block.type === "h2" || block.type === "p") return total + wordsIn(block.text);
+    if (block.type === "ul" || block.type === "ol") return total + wordsIn(block.items.join(" "));
+    if (block.type === "table") return total + wordsIn([...block.head, ...block.rows.flat()].join(" "));
+    return total;
+  }, 0);
+}
+
+export function minutesToRead(post: Post) {
+  return Math.max(1, Math.round(postWordCount(post) / 220));
+}
