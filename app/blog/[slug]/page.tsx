@@ -7,17 +7,17 @@ import { JsonLd } from "@/components/json-ld";
 import { PostBody } from "@/components/post-body";
 import { TextLink } from "@/components/text-link";
 import { pageMetadata } from "@/lib/metadata";
-import { formatPostDate, getPost, posts } from "@/lib/posts";
+import { formatPostDate, getPublishedPost, publishedPosts } from "@/lib/posts";
 import { hours } from "@/lib/site";
 import { getSiteUrl } from "@/lib/site-url";
 
 export function generateStaticParams() {
-  return posts.map((post) => ({ slug: post.slug }));
+  return publishedPosts.map((post) => ({ slug: post.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
-  const post = getPost(slug);
+  const post = getPublishedPost(slug);
   if (!post) return {};
 
   const base = pageMetadata({ title: post.title, description: post.description, path: `/blog/${post.slug}` });
@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const post = getPost(slug);
+  const post = getPublishedPost(slug);
   if (!post) notFound();
 
   const url = `${getSiteUrl()}/blog/${post.slug}`;

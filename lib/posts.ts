@@ -1321,8 +1321,18 @@ export const posts: Post[] = [
   },
 ];
 
+export const PUBLIC_POST_SLUGS = new Set([
+  "pub-in-electronic-city-kerala-food-flying-fox",
+]);
+
+export const publishedPosts = posts.filter((post) => PUBLIC_POST_SLUGS.has(post.slug));
+
 export function getPost(slug: string) {
   return posts.find((post) => post.slug === slug);
+}
+
+export function getPublishedPost(slug: string) {
+  return publishedPosts.find((post) => post.slug === slug);
 }
 
 export function formatPostDate(date: string) {

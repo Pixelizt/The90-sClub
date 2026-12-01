@@ -4,7 +4,7 @@ import Link from "next/link";
 import { PageHero } from "@/components/page-hero";
 import { pageMetadata } from "@/lib/metadata";
 import { photos } from "@/lib/photos";
-import { formatPostDate, minutesToRead, posts } from "@/lib/posts";
+import { formatPostDate, minutesToRead, publishedPosts } from "@/lib/posts";
 import { seo } from "@/lib/seo";
 
 export const metadata = pageMetadata(seo.blog);
@@ -27,7 +27,7 @@ export default function BlogIndexPage() {
             From the <em>blog</em>
           </h2>
           <ul className="mt-12 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
-            {posts.map((post) => (
+            {publishedPosts.map((post) => (
               <li key={post.slug}>
                 <Link href={`/blog/${post.slug}`} className="group block">
                   <div className="lux-photo relative aspect-[16/9]">
