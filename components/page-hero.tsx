@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 
 import type { Photo } from "@/lib/photos";
 import { cn } from "@/lib/utils";
@@ -52,7 +52,19 @@ export function PageHero({
             </ol>
           </nav>
         ) : null}
-        <p className="eyebrow text-gold-highlight">{eyebrow}</p>
+        <p className="eyebrow text-gold-highlight">
+          {eyebrow.split(" · ").map((part, index, parts) =>
+            index < parts.length - 1 ? (
+              <Fragment key={part}>
+                <span className="whitespace-nowrap">{part} ·</span>{" "}
+              </Fragment>
+            ) : (
+              <span key={part} className="whitespace-nowrap">
+                {part}
+              </span>
+            ),
+          )}
+        </p>
         <h1 className={cn("lux-h1 mt-5 max-w-[16ch] text-ivory", titleClassName)}>{title}</h1>
         <p className="prose-body mt-5 max-w-[56ch] text-ivory/90">{lede}</p>
         {actions ? <div className="mt-8 flex flex-wrap items-center gap-3">{actions}</div> : null}
