@@ -1,5 +1,13 @@
 import { photos, type Photo } from "@/lib/photos";
 
+/** Blog covers use 16:9 crops in /photos/blog so homepage assets stay untouched. */
+function blogCover<T extends { src: string; alt: string; position?: string }>(photo: T, alt: string): Omit<T, "position"> & { src: string; alt: string } {
+  const file = photo.src.split("/").pop() as string;
+  const { position: _ignored, ...rest } = photo;
+  return { ...rest, src: `/photos/blog/${file}`, alt };
+}
+
+
 /**
  * Blog posts. Facts come only from the live site pages (/, /menu, /kerala-food, /visit).
  * Inline markup in text: **bold** and [label](/path). Internal links point only to live pages.
@@ -30,7 +38,7 @@ export const posts: Post[] = [
     date: "2026-12-24",
     description: "Ordering biryani in Electronic City? Here is what to pair with the Kerala Style Chicken Biryani at The 90s Club, from Chicken Stew to ghee roasts and veg starters.",
     keyword: "biryani in electronic city",
-    cover: { ...photos.chilliChicken, alt: "Chilli Chicken with spring onion and sesame on a black plate, a starter to order with biryani in Electronic City at The 90s Club." },
+    cover: blogCover(photos.chilliChicken, "Chilli Chicken with spring onion and sesame on a black plate, a starter to order with biryani in Electronic City at The 90s Club."),
     body: [
       {
         "type": "p",
@@ -195,7 +203,7 @@ export const posts: Post[] = [
     date: "2026-12-21",
     description: "Craving biryani in Electronic City? Meet the Kerala Style Chicken Biryani at The 90s Club, made with short-grain rice and slow-cooked chicken, served with curry and flatbread.",
     keyword: "biryani in electronic city",
-    cover: { ...photos.biryani, alt: "A bowl of Kerala-style biryani topped with spring onion, served with a curry and flatbread at The 90s Club in Electronic City." },
+    cover: blogCover(photos.biryani, "A bowl of Kerala-style biryani topped with spring onion, served with a curry and flatbread at The 90s Club in Electronic City."),
     body: [
       {
         "type": "p",
@@ -350,7 +358,7 @@ export const posts: Post[] = [
     date: "2026-12-17",
     description: "Planning a team lunch at a restobar in Electronic City? Here is how The 90s Club handles office groups, set menus, seating, parking and WhatsApp booking.",
     keyword: "restobar in electronic city",
-    cover: { ...photos.booth, alt: "Booth seating with orange tables under hanging bulbs at The 90s Club, a restobar in Electronic City, ready for a team lunch." },
+    cover: blogCover(photos.booth, "Booth seating with orange tables under hanging bulbs at The 90s Club, a restobar in Electronic City, ready for a team lunch."),
     body: [
       {
         "type": "p",
@@ -515,7 +523,7 @@ export const posts: Post[] = [
     date: "2026-12-14",
     description: "The 90s Club is a restobar in Electronic City that pairs Kerala plates with Flying Fox craft beer, 90s music and a retro room at Millennium Plaza, Hebbagodi.",
     keyword: "restobar in electronic city",
-    cover: { ...photos.neonBeer, alt: "A neon sign of two clinking beer bottles on a stone wall framed in purple light at The 90s Club, a restobar in Electronic City." },
+    cover: blogCover(photos.neonBeer, "A neon sign of two clinking beer bottles on a stone wall framed in purple light at The 90s Club, a restobar in Electronic City."),
     body: [
       {
         "type": "p",
@@ -687,7 +695,7 @@ export const posts: Post[] = [
     date: "2026-12-10",
     description: "Want dinner and drinks in one place? The 90s Club is a restaurant in Electronic City with a Kerala kitchen and a Flying Fox taproom under one roof.",
     keyword: "restaurant in electronic city",
-    cover: { ...photos.neonBar, alt: "The bar counter at The 90s Club, a restaurant in Electronic City, with the arched 90s Club logo lit on a blue LED bar front and bar stools in front." },
+    cover: blogCover(photos.neonBar, "The bar counter at The 90s Club, a restaurant in Electronic City, with the arched 90s Club logo lit on a blue LED bar front and bar stools in front."),
     body: [
       {
         "type": "p",
@@ -847,7 +855,7 @@ export const posts: Post[] = [
     date: "2026-12-07",
     description: "A guide to the menu at The 90s Club, one of the restaurants in Electronic City with a Kerala kitchen, from biryani and seafood to veg, North Indian and Chinese plates.",
     keyword: "restaurant in electronic city",
-    cover: { ...photos.foodSpread, alt: "Chilli chicken, biryani, a curry, flatbread and two cocktails on a table at The 90s Club, a restaurant in Electronic City, with the lit bar logo behind." },
+    cover: blogCover(photos.foodSpread, "Chilli chicken, biryani, a curry, flatbread and two cocktails on a table at The 90s Club, a restaurant in Electronic City, with the lit bar logo behind."),
     body: [
       {
         "type": "p",
@@ -1010,7 +1018,7 @@ export const posts: Post[] = [
     date: "2026-12-03",
     description: "Planning a late evening at a pub in Electronic City? Here are The 90s Club's hours, event nights, indoor AC seating, parking and how to book on WhatsApp.",
     keyword: "pub in electronic city",
-    cover: { ...photos.boombox, alt: "The music corner at The 90s Club, a pub in Electronic City, with a boombox-print DJ booth, a disco-ball mural and a purple neon wall." },
+    cover: blogCover(photos.boombox, "The music corner at The 90s Club, a pub in Electronic City, with a boombox-print DJ booth, a disco-ball mural and a purple neon wall."),
     body: [
       {
         "type": "p",
@@ -1170,7 +1178,7 @@ export const posts: Post[] = [
     date: "2026-11-30",
     description: "Looking for a pub in Electronic City? The 90s Club pairs a Kerala kitchen with Flying Fox craft beer and 90s music at Millennium Plaza, Hebbagodi.",
     keyword: "pub in electronic city",
-    cover: { ...photos.interiorNeon, alt: "Inside The 90s Club, a pub in Electronic City, with blue neon lines on the ceiling, the lit logo bar and high tables with stools." },
+    cover: blogCover(photos.interiorNeon, "Inside The 90s Club, a pub in Electronic City, with blue neon lines on the ceiling, the lit logo bar and high tables with stools."),
     body: [
       {
         "type": "p",

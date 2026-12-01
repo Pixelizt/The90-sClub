@@ -7,14 +7,18 @@ export function PageHero({
   title,
   lede,
   photo,
+  variant,
 }: {
   eyebrow: string;
   title: string;
   lede: string;
   photo: Photo;
+  variant?: "banner";
 }) {
   return (
-    <header className="relative flex min-h-[26rem] items-end overflow-hidden bg-black text-ivory lg:min-h-[34rem]">
+    <header className={variant === "banner"
+      ? "relative flex aspect-[16/9] max-h-[70vh] items-end overflow-hidden bg-black text-ivory"
+      : "relative flex min-h-[26rem] items-end overflow-hidden bg-black text-ivory lg:min-h-[34rem]"}>
       <Image
         src={photo.src}
         alt={photo.alt}

@@ -16,7 +16,8 @@ export default function BlogIndexPage() {
         eyebrow="The 90s Club blog"
         title="Notes from the taproom"
         lede="Guides to the Kerala kitchen, Flying Fox pints and planning a visit to The 90s Club, Millennium Plaza, Hebbagodi, Electronic City."
-        photo={photos.logoWall}
+        photo={{ ...photos.logoWall, src: photos.logoWall.src.replace("/photos/", "/photos/blog/") }}
+        variant="banner"
       />
 
       <section className="lux-section bg-ivory">
@@ -29,7 +30,7 @@ export default function BlogIndexPage() {
             {posts.map((post) => (
               <li key={post.slug}>
                 <Link href={`/blog/${post.slug}`} className="group block">
-                  <div className="lux-photo relative aspect-[4/3]">
+                  <div className="lux-photo relative aspect-[16/9]">
                     <Image
                       src={post.cover.src}
                       alt={post.cover.alt}
