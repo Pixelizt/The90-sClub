@@ -24,7 +24,7 @@ export default function VisitPage() {
       <PageHero
         eyebrow="Electronic City · Hebbagodi"
         title="Find The 90s Club"
-        lede="Millennium Plaza on Hosur Road, Hebbagodi. Open daily noon to midnight, parking on site, Biocon Hebbagodi metro nearby."
+        lede="Pub in Hebbagodi at Millennium Plaza, Hosur Road. Open daily noon to midnight, parking on site, Biocon Hebbagodi metro nearby."
         photo={photos.streetSign}
       />
 
@@ -91,8 +91,8 @@ export default function VisitPage() {
             <p className="mt-2 text-sm leading-6 text-ink-soft">Parking is available at Millennium Plaza.</p>
             <h3 className="lux-h3 mt-8 text-ink">Who comes here</h3>
             <p className="mt-2 text-sm leading-6 text-ink-soft">
-              Guests from {areas.join(", ")}, and the office crowd from E-City Phase 1 and Phase 2, about two kilometres
-              up Hosur Road.
+              Guests from {areas.join(", ")}, Huskur Gate, Bommasandra and the offices of E-City Phase 1 and 2, up
+              Hosur Road.
             </p>
           </div>
         </div>
@@ -113,7 +113,7 @@ export default function VisitPage() {
       >
         <p>
           WhatsApp for a table, call for anything else, and follow {links.instagramHandle} on Instagram for event
-          nights, live music, karaoke and new plates from the kitchen.{" "}
+          nights, offers and new plates from the kitchen.{" "}
           <a href={whatsappHref(whatsappMessages.subscribe)} target="_blank" rel="noopener noreferrer" className="underline decoration-gold/70 underline-offset-4 hover:text-gold-highlight">
             Join the WhatsApp list
             <span className="sr-only"> (opens in a new tab)</span>

@@ -51,7 +51,7 @@ export default function HomePage() {
             <br className="hidden sm:block" /> in <em>Electronic City</em>
           </h1>
           <p className="prose-body mx-auto mt-6 max-w-[46ch] text-ivory/90">
-            Kerala biryani and seafood, Flying Fox craft beer, and the music you grew up on.
+            A restobar with Kerala biryani, seafood, Flying Fox craft beer and 90s music.
           </p>
           <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
             <PillLink href={whatsappHref(whatsappMessages.book)} tone="solid" external>

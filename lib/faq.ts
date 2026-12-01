@@ -24,7 +24,7 @@ export const homeFaqs: FaqItem[] = [
   {
     question: "Is the seating indoors and air-conditioned?",
     answer:
-      "Yes. The 90s Club is on the rooftop level of Millennium Plaza, fully enclosed and air-conditioned, with about 80 seats.",
+      "Yes. It's an indoor room on the rooftop level of Millennium Plaza, fully AC, not open-air, with about 80 seats.",
   },
   {
     question: "How late are you open?",
@@ -44,9 +44,9 @@ export const homeFaqs: FaqItem[] = [
 
 export const keralaFaqs: FaqItem[] = [
   {
-    question: "Where can I get craft beer and Kerala food near Hebbagodi?",
+    question: "Where can I get Kerala biryani and craft beer near Hebbagodi?",
     answer:
-      "At The 90s Club, Millennium Plaza, Hosur Rd: Kerala plates and Flying Fox craft beer under one roof.",
+      "At The 90s Club, Millennium Plaza, Hosur Rd: Kerala biryani and Flying Fox craft beer under one roof.",
   },
   {
     question: "What Kerala dishes do you serve?",

@@ -1,11 +1,12 @@
+import Link from "next/link";
 
 import { PartyEnquiryForm } from "@/components/party-enquiry-form";
 
 const plans = [
-  { title: "Birthday Parties", copy: "Reserved tables and group menus" },
-  { title: "Team Lunches & Corporate", copy: "Set menus for office teams" },
-  { title: "Date Nights", copy: "Quiet tables for two" },
-  { title: "Student Hangouts", copy: "Budget-friendly group combos" },
+  { title: "Birthday Parties", copy: "Reserved tables and group menus", href: "/celebrations" },
+  { title: "Team Lunches & Corporate", copy: "Set menus for office teams", href: "/corporate-team-dining" },
+  { title: "Date Nights", copy: "Quiet tables for two", href: "/celebrations" },
+  { title: "Student Hangouts", copy: "Budget-friendly group combos", href: undefined },
 ] as const;
 
 /** 10 Parties, events & group booking. */
@@ -24,11 +25,15 @@ export function PartiesSection() {
             fuss. Birthdays and team lunches are what we do most.
           </p>
           <ul className="mt-10">
-            {plans.map(({ title, copy }) => (
+            {plans.map(({ title, copy, href }) => (
               <li key={title}>
                 <div className="flex items-center gap-6 border-b border-line py-5">
                   <span className="min-w-0 flex-1">
-                    <span className="block font-heading text-[1.5rem] leading-tight text-ink">{title}</span>
+                    {href ? (
+                      <Link href={href} className="block font-heading text-[1.5rem] leading-tight text-ink hover:text-gold-ink">{title}</Link>
+                    ) : (
+                      <span className="block font-heading text-[1.5rem] leading-tight text-ink">{title}</span>
+                    )}
                     <span className="mt-1 block text-sm text-ink-soft">{copy}</span>
                   </span>
                 </div>

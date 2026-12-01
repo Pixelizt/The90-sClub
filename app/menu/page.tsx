@@ -16,11 +16,11 @@ export default function MenuPage() {
         <div className="lux-container text-center">
           <p className="eyebrow text-gold-ink">The 90s Club · Electronic City</p>
           <h1 className="lux-h1 mx-auto mt-5 max-w-[24ch] text-ink">
-            The 90s Club menu,
-            <br className="hidden sm:block" /> <em>crafted in Kerala</em>
+            Non-veg &amp; Kerala menu,
+            <br className="hidden sm:block" /> <em>Electronic City</em>
           </h1>
           <p className="mx-auto mt-5 max-w-[52ch] font-heading text-[1.35rem] text-ink-soft">
-            Kerala plates lead the card. Starters, mains and Chinese favourites for the table, with Flying Fox craft
+            Chicken, prawn and fish plates lead the card, with veg starters and Chinese favourites. Flying Fox craft
             beer at the bar. Prices in rupees.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
