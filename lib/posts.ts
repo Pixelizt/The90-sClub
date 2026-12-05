@@ -491,6 +491,14 @@ export const posts: Post[] = [
       },
       {
         "type": "h2",
+        "text": "Getting the food out on time"
+      },
+      {
+        "type": "p",
+        "text": "If your team has a fixed window, say so when you book. The [corporate team dining page](/corporate-team-dining) explains that the kitchen will plan your order so the food comes out together, and that tables can be set and ready when you arrive. A simple group order is two or three starters for the table, a Kerala Style Chicken Biryani for every two people, and Paneer Butter Masala with Jeera Rice for vegetarians. Tell the team how you want to pay, whether split or as one bill, so settling up is quick."
+      },
+      {
+        "type": "h2",
         "text": "A short checklist for organisers"
       },
       {
