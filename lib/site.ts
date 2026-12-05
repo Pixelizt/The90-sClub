@@ -103,6 +103,7 @@ export const primaryNav: readonly NavItem[] = [
   },
   { href: "/#gallery", label: "Gallery" },
   { href: "/visit", label: "Contact" },
+  { href: "/blog", label: "Blog" },
 ];
 
 /** Footer quick links (SEO handover B2): all seven pages. */
