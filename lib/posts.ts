@@ -1323,6 +1323,7 @@ export const posts: Post[] = [
 
 export const PUBLIC_POST_SLUGS = new Set([
   "pub-in-electronic-city-kerala-food-flying-fox",
+  "pub-in-electronic-city-late-evenings",
 ]);
 
 export const publishedPosts = posts.filter((post) => PUBLIC_POST_SLUGS.has(post.slug));
