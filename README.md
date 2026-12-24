@@ -48,7 +48,7 @@ Redo these five things whenever a newer preview replaces the folder:
 1. Every `href` and `src` in `index.html` and `thank-you.html` starts with `/team-lunch-dinner/`. The page is served without a trailing slash, so the starter's relative paths (`img/…`, `style.css`) would point at the site root and break.
 2. `config.js` has `thanks: "/team-lunch-dinner/thank-you"`, for the same reason, and `api: "/api/lead"`.
 3. The share image address (`og:image`) uses www.the90sclub.in.
-4. The site's Tag Manager snippet (GTM-MK8472J6) and Microsoft Clarity snippet are pasted in by hand, because these pages do not get them from `app/layout.tsx`. `GTM_ID` in `track.js` stays empty so Tag Manager loads only once.
+4. Three tag snippets are pasted in by hand, because these pages do not get them from `app/layout.tsx`: the site's Tag Manager (GTM-MK8472J6), the Stape Tag Manager (GTM-MSF4N877, loaded from xlvcqkio.in.stape.io) and Microsoft Clarity. Every other page gets the same three from `components/analytics.tsx`, with the IDs in `lib/analytics.ts`. `GTM_ID` in `track.js` stays empty so Tag Manager loads only once.
 5. The preview's own `robots.txt` and `vercel.json` are left out. Its one-day cache rule for photos and fonts is in `next.config.ts`.
 
 How an enquiry is sent:

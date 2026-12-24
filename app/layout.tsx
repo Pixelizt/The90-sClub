@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Inter } from "next/font/google";
 import type { ReactNode } from "react";
 
-import { Analytics } from "@/components/analytics";
+import { Analytics, AnalyticsNoScript } from "@/components/analytics";
 import { JsonLd } from "@/components/json-ld";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
@@ -82,6 +82,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <Analytics />
       </head>
       <body className="flex min-h-full flex-col bg-ivory text-ink" id="top">
+        <AnalyticsNoScript />
         <a
           href="#content"
           className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[70] focus:rounded-full focus:bg-gold focus:px-4 focus:py-2 focus:font-semibold focus:text-black"
