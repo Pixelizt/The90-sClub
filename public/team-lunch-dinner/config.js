@@ -1,0 +1,31 @@
+window.LP = {
+  key: "90sclub-v2",
+  client: "The 90s Club, Electronic City",
+  wa: "919632141188",
+  locale: "en-IN",
+  thanks: "/team-lunch-dinner/thank-you",
+  minPhone: 10,
+  leadDays: 1,
+  min: 8,
+  max: 80,
+  step: 1,
+  start: 18,
+  plus: false,
+  unit: "people",
+  next: "Next",
+  send: "Get the team menu",
+  sending: "One second…",
+  title: "Team enquiry",
+  ask: "Please send me the team menu and the price per head.\nVegetarians, roughly: \nWe need to be back at work by: ",
+  hello: "Hello, I'd like to plan a team meal at The 90s Club. Please send me the team menu and the price per head.",
+  copied: "Copied.",
+  sent: "WhatsApp is open. Press send there and we'll reply.",
+  labels: { people: "People", occasion: "What for", when: "When", name: "Name", phone: "Phone" },
+  errors: {
+    occasion: "Pick one so we know what to plan.",
+    date: "Pick a day so we can check our tables.",
+    time: "Pick a time, or choose Not sure yet.",
+    name: "Add your name so we know who to reply to.",
+    phone: "Please check the number. It should have 10 digits."
+  }
+};

@@ -19,6 +19,22 @@ const nextConfig: NextConfig = {
       { source: "/about", destination: "/#story", statusCode: 302 },
     ];
   },
+  // Ad landing pages are plain HTML in public/ (see README, "Ad landing pages").
+  // Next.js does not serve index.html for a folder, so each address is rewritten to its file.
+  async rewrites() {
+    return [
+      { source: "/team-lunch-dinner", destination: "/team-lunch-dinner/index.html" },
+      { source: "/team-lunch-dinner/thank-you", destination: "/team-lunch-dinner/thank-you.html" },
+    ];
+  },
+  async headers() {
+    return [
+      {
+        source: "/team-lunch-dinner/:folder(img|fonts)/:file*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=86400" }],
+      },
+    ];
+  },
   turbopack: {
     rules: {
       "*.css": {
